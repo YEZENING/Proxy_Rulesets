@@ -1,21 +1,11 @@
 # NAME: APPLE MAPS
 # AUTHOR: James Ye
-# UPDATED: 2026-11-23 13:22:00 +0800
-# DOMAIN: 35
-# DOMAIN-SUFFIX: 35
-# TOTAL: 70
+# UPDATED: 2026-12-02 20:37:00
+# DOMAIN: 25
+# DOMAIN-SUFFIX: 6
+# TOTAL: 31
 
 payload:
-  - DOMAIN,cdn-cn.apple-mapkit.com
-  - DOMAIN,cdn-cn1.apple-mapkit.com
-  - DOMAIN,cdn-cn2.apple-mapkit.com
-  - DOMAIN,cdn-cn3.apple-mapkit.com
-  - DOMAIN,cdn-cn4.apple-mapkit.com
-  - DOMAIN,cdn.apple-mapkit.com
-  - DOMAIN,cdn1.apple-mapkit.com
-  - DOMAIN,cdn2.apple-mapkit.com
-  - DOMAIN,cdn3.apple-mapkit.com
-  - DOMAIN,cdn4.apple-mapkit.com
   - DOMAIN,configuration.ls.apple.com
   - DOMAIN,gs-loc-cn.apple.com
   - DOMAIN,gs-loc.apple.com
@@ -44,36 +34,6 @@ payload:
   - DOMAIN-SUFFIX,apple-mapkit.com
   - DOMAIN-SUFFIX,apple-maps.cn
   - DOMAIN-SUFFIX,cdn-apple-mapkit.com
-  - DOMAIN-SUFFIX,cdn-cn1.apple-mapkit.com
-  - DOMAIN-SUFFIX,cdn-cn2.apple-mapkit.com
-  - DOMAIN-SUFFIX,cdn-cn3.apple-mapkit.com
-  - DOMAIN-SUFFIX,cdn-cn4.apple-mapkit.com
-  - DOMAIN-SUFFIX,cdn.apple-mapkit.com
-  - DOMAIN-SUFFIX,cdn1.apple-mapkit.com
-  - DOMAIN-SUFFIX,cdn2.apple-mapkit.com
-  - DOMAIN-SUFFIX,cdn3.apple-mapkit.com
-  - DOMAIN-SUFFIX,cdn4.apple-mapkit.com
   - DOMAIN-SUFFIX,dispatcher.is.autonavi.com
-  - DOMAIN-SUFFIX,gs-loc-cn.apple.com
-  - DOMAIN-SUFFIX,gs-loc.apple.com
-  - DOMAIN-SUFFIX,gsp10-ssl-cn.ls.apple.com
-  - DOMAIN-SUFFIX,gsp11-cn.ls.apple.com
-  - DOMAIN-SUFFIX,gsp12-cn.ls.apple.com
-  - DOMAIN-SUFFIX,gsp13-cn.ls.apple.com
-  - DOMAIN-SUFFIX,gsp4-cn.ls.apple.com
   - DOMAIN-SUFFIX,gsp4-cn.ls.apple.com.edgekey.net
-  - DOMAIN-SUFFIX,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net
-  - DOMAIN-SUFFIX,gsp5-cn.ls.apple.com
-  - DOMAIN-SUFFIX,gsp85-cn-ssl.ls.apple.com
-  - DOMAIN-SUFFIX,gspe11-2-cn-ssl.ls.apple.com
-  - DOMAIN-SUFFIX,gspe19-2-cn-ssl.ls-apple.com.akadns.net
-  - DOMAIN-SUFFIX,gspe19-2-cn-ssl.ls.apple.com
-  - DOMAIN-SUFFIX,gspe19-cn-ssl.ls.apple.com
-  - DOMAIN-SUFFIX,gspe19-cn.ls-apple.com.akadns.net
-  - DOMAIN-SUFFIX,gspe19-cn.ls.apple.com
-  - DOMAIN-SUFFIX,gspe21-ssl.ls.apple.com
-  - DOMAIN-SUFFIX,gspe35-ssl.ls.apple.com
-  - DOMAIN-SUFFIX,gspe79-cn-ssl.ls.apple.com
-  - DOMAIN-SUFFIX,ls.apple.com
   - DOMAIN-SUFFIX,ls.apple.com.edgesuite.net
-
