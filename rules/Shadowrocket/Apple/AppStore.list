@@ -1,0 +1,9 @@
+# NAME: APP STORE
+# AUTHOR: James Ye
+# UPDATED: 2026-12-02 21:25:25
+# DOMAIN: 0
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+
+DOMAIN-SUFFIX,iosapps.itunes.apple.com
+DOMAIN-SUFFIX,osxapps.itunes.apple.com
