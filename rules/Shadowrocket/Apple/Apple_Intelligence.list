@@ -1,10 +1,11 @@
 # NAME: APPLE SIRI AI
 # AUTHOR: James Ye
-# UPDATED: 2026-11-23 13:22:00 +0800
+# UPDATED: 2026-12-02 20:47:30
 # DOMAIN: 14
 # DOMAIN-SUFFIX: 17
 # DOMAIN-KEYWORD: 1
 # TOTAL: 32
+
 DOMAIN,apple-relay.apple.com
 DOMAIN,apple-relay.cloudflare.com
 DOMAIN,apple-relay.fastly-edge.com
